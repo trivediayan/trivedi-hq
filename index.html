@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Trivedi Headquarters</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Firebase -->
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
+
+</head>
+<body>
+
+  <div class="container" id="loginBox">
+    <h1>Trivedi Headquarters</h1>
+    <p class="subtitle">Private Family Network</p>
+
+    <input id="email" type="email" placeholder="Email">
+    <input id="password" type="password" placeholder="Password">
+
+    <button onclick="login()">Enter HQ</button>
+    <p id="error"></p>
+  </div>
+
+ <div class="container hidden" id="dashboard">
+  <h2>Trivedi Headquarters</h2>
+  <p class="muted">Family Secure Network</p>
+
+  <div id="chatBox" style="
+    height:300px;
+    overflow:auto;
+    background:#0d0d0d;
+    padding:15px;
+    border-radius:10px;
+    margin-bottom:10px;
+  "></div>
+
+  <input id="msgInput" placeholder="Message family..." style="width:70%">
+  <button onclick="sendMessage()">Send</button>
+  <br><br>
+  <button onclick="logout()">Logout</button>
+</div>
+
+
+
+  <script src="app.js"></script>
+</body>
+</html>
